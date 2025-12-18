@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+
+pydantic
+python-dotenv
+
+numpy<2.0
+scikit-learn
+
+faiss-cpu
+sentence-transformers
+
+pypdf
+tqdm
+
+google-generativeai
